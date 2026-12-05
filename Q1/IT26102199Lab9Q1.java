@@ -1,4 +1,4 @@
-import java.util.Scanner
+import java.util.Scanner;
 
 public class IT26102199Lab9Q1{
 	public static void main(String[] args){
